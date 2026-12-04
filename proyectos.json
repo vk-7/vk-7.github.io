@@ -57,6 +57,13 @@
       "privado": true
     },
     {
+      "nombre": "probador-red",
+      "descripcion": "Probador de puntos de red con switch (emisor/receptor, Windows)",
+      "lenguaje": "Rust",
+      "actualizado": "2026-12-03T22:45:26Z",
+      "privado": true
+    },
+    {
       "nombre": "ralenti",
       "descripcion": "App de escritorio para Linux (Qt) que acumula horas de juego en Steam, gestiona logros y consigue cromos.",
       "lenguaje": "C++",
@@ -88,7 +95,7 @@
       "nombre": "vk-7.github.io",
       "descripcion": "Este portafolio. Se arma solo con mis repos de GitHub y se actualiza cada día.",
       "lenguaje": "CSS",
-      "actualizado": "2026-12-02T06:58:35Z",
+      "actualizado": "2026-12-03T11:40:28Z",
       "privado": false,
       "url": "https://github.com/vk-7/vk-7.github.io"
     }
