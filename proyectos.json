@@ -60,7 +60,7 @@
       "nombre": "probador-red",
       "descripcion": "Probador de puntos de red con switch (emisor/receptor, Windows)",
       "lenguaje": "Rust",
-      "actualizado": "2026-12-03T22:45:26Z",
+      "actualizado": "2026-12-04T21:00:26Z",
       "privado": true
     },
     {
@@ -95,7 +95,7 @@
       "nombre": "vk-7.github.io",
       "descripcion": "Este portafolio. Se arma solo con mis repos de GitHub y se actualiza cada día.",
       "lenguaje": "CSS",
-      "actualizado": "2026-12-03T11:40:28Z",
+      "actualizado": "2026-12-04T18:02:14Z",
       "privado": false,
       "url": "https://github.com/vk-7/vk-7.github.io"
     }
