@@ -18,7 +18,7 @@
       "nombre": "cefalon-vex",
       "descripcion": "Bot de Discord que muestra el estado del mundo de Warframe, como arbitraciones y Archon Hunt, con comandos de barra.",
       "lenguaje": "JavaScript",
-      "actualizado": "2026-09-25T22:53:08Z",
+      "actualizado": "2026-12-18T18:44:03Z",
       "privado": true
     },
     {
@@ -81,21 +81,21 @@
       "nombre": "repara-codigo-maf",
       "descripcion": "Corrige cada segundo los códigos de etiqueta en los calibradores MAF de las líneas de cereza. Junta en una sola app las dos que había.",
       "lenguaje": "Python",
-      "actualizado": "2026-11-21T23:29:57Z",
+      "actualizado": "2026-12-18T18:44:06Z",
       "privado": true
     },
     {
       "nombre": "respaldos-pi",
       "descripcion": "Respaldos automáticos de bases de datos SQL Server desde una Raspberry Pi, con un bot de Telegram para avisos y control.",
       "lenguaje": "HTML",
-      "actualizado": "2026-11-21T23:45:22Z",
+      "actualizado": "2026-12-18T18:46:42Z",
       "privado": true
     },
     {
       "nombre": "vk-7.github.io",
       "descripcion": "Este portafolio. Se arma solo con mis repos de GitHub y se actualiza cada día.",
       "lenguaje": "CSS",
-      "actualizado": "2026-12-17T15:50:39Z",
+      "actualizado": "2026-12-18T15:47:43Z",
       "privado": false,
       "url": "https://github.com/vk-7/vk-7.github.io"
     }
