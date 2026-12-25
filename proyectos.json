@@ -32,7 +32,7 @@
       "nombre": "fx-nuevo",
       "descripcion": "Reemplazo por partes del ERP FX sobre la misma BD (Tauri + Rust + Svelte)",
       "lenguaje": "Rust",
-      "actualizado": "2026-12-24T16:24:18Z",
+      "actualizado": "2026-12-25T14:07:10Z",
       "privado": true
     },
     {
@@ -74,7 +74,7 @@
       "nombre": "rehacer-fx",
       "descripcion": "Estudio del ERP FX para el reemplazo (fx-nuevo)",
       "lenguaje": "PowerShell",
-      "actualizado": "2026-12-24T11:19:40Z",
+      "actualizado": "2026-12-25T14:08:47Z",
       "privado": true
     },
     {
@@ -102,7 +102,7 @@
       "nombre": "vk-7.github.io",
       "descripcion": "Este portafolio. Se arma solo con mis repos de GitHub y se actualiza cada día.",
       "lenguaje": "CSS",
-      "actualizado": "2026-12-23T16:40:30Z",
+      "actualizado": "2026-12-24T16:32:55Z",
       "privado": false,
       "url": "https://github.com/vk-7/vk-7.github.io"
     }
